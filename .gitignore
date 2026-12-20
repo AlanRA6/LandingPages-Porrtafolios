@@ -1,0 +1,25 @@
+# Claude: reglas, skills, agentes y sus registros (solo locales)
+.claude/
+CLAUDE.md
+.unslop-anything/
+
+# Herramientas y sistema
+.playwright/
+.playwright-cli/
+.taste-skill/
+.impeccable/
+node_modules/
+__pycache__/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Material original del negocio e inspiración de terceros: no se publica
+proyectos/*/referencias/*
+!proyectos/*/referencias/LEEME.md
+
+# Respaldos locales de versiones: el historial de Git los reemplaza
+proyectos/*/versiones/

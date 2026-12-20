@@ -1,0 +1,49 @@
+/* Copa 3D de la portada. Sin WebGL no aparece y la portada queda solo con texto. */
+@property --trago{syntax:"<color>";inherits:true;initial-value:#e3ee86}
+.copa-caja{display:none}
+.con3d .portada-marco{transition:--trago .6s ease}
+.con3d .copa-caja{display:block}
+.con3d .insignia{text-shadow:0 0 10px #0B1109,0 0 4px #0B1109}
+.copa-caja::before{content:"";position:absolute;inset:8% 4%;background:radial-gradient(closest-side,color-mix(in srgb,var(--trago) 24%,transparent),transparent);pointer-events:none}
+#copa{position:absolute;inset:0;width:100%;height:100%}
+#copa{opacity:0}
+.copa-lista #copa{opacity:1}
+.mov .copa-lista #copa{animation:servir .7s var(--sale) both}
+@keyframes servir{from{opacity:0}}
+.copa-pie{position:absolute;z-index:1;left:0;right:0;text-align:center}
+.trago{max-width:none;font:italic 2.1rem/1.1 BambuTitulo,Georgia,serif;color:var(--crema);transition:opacity .2s ease}
+.trago .precio{font-size:1.15rem;font-style:normal;margin-left:.4rem}
+.cambia .trago{opacity:0}
+.tragos{display:flex;justify-content:center;list-style:none}
+.tragos button{min-height:44px;padding:0 .7rem;border:0;background:none;color:var(--crema);font:500 .95rem Figtree,sans-serif;white-space:nowrap;cursor:pointer}
+.tragos [aria-current]{color:var(--oro);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.45em}
+@media(hover:hover) and (pointer:fine){.tragos button:hover{color:var(--oro)}}
+
+@media(min-width:1001px){
+  .con3d .portada-marco{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);place-items:center start;text-align:left;padding:6rem var(--margen) 3rem}
+  .con3d .portada-centro{align-items:flex-start}
+  .con3d .portada .acciones{justify-content:flex-start}
+  .con3d .bajada{margin-inline:0}
+  .con3d h1{font-size:clamp(3.4rem,7.6vw,7.6rem)}
+  .con3d .copa-caja{position:absolute;top:0;right:0;width:52%;height:100%}
+  .copa-pie{bottom:clamp(1.5rem,5vh,3rem)}
+}
+@media(max-width:1000px){
+  .con3d .portada-marco{display:flex;flex-direction:column;align-items:stretch;padding:5.6rem var(--margen) 0}
+  .con3d .copa-caja{position:relative;flex:none;height:calc(100svh - var(--texto,28rem) - 5.6rem - 4.6rem);min-height:230px;margin:0 calc(var(--margen)*-1)}
+  #copa{height:calc(100% - 4.6rem);mask-image:linear-gradient(transparent,#000 14%,#000 95%,transparent)}
+  .copa-pie{bottom:0}
+  .con3d .pausa{bottom:8.6rem}
+  .trago{font-size:1.6rem}
+  .tragos button{font-size:clamp(.82rem,3.7vw,1rem);padding:0 clamp(.3rem,1.5vw,.8rem)}
+}
+@media(max-width:700px){
+  .con3d .insignia{margin:0 0 .6rem;font-size:.95rem}
+  .con3d .portada .acciones{flex-wrap:nowrap;gap:.5rem}
+  .con3d .portada .boton{gap:.5rem;padding-left:1.05rem;font-size:.95rem;white-space:nowrap}
+  .con3d .portada .linea{padding-right:1.05rem}
+  .con3d h1{font-size:clamp(2.5rem,12vw,3.6rem)}
+  .con3d .bajada{margin:.9rem auto 1.1rem;font-size:1rem;line-height:1.5}
+}
+/* En teléfonos bajitos la copa le gana el lugar a la bajada */
+@media(max-width:700px) and (max-height:740px){.con3d .bajada{display:none}.con3d h1{margin-bottom:1rem}}

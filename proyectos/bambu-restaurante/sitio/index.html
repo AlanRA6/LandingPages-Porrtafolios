@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="es-MX" data-temporada="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bambú Restaurante Bar | Progreso de Obregón, Hidalgo</title>
+<meta name="description" content="Desayunos, carnes, mariscos y coctelería entre bambú y luces de mimbre. Emiliano Zapata 65, Progreso de Obregón, Hidalgo.">
+<!-- Quitar esta línea cuando se publique la versión final -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E0D09">
+<meta property="og:title" content="Bambú Restaurante Bar">
+<meta property="og:description" content="Del primer café a la última copa, en Progreso de Obregón.">
+<meta property="og:image" content="img/compartir.jpg">
+<link rel="icon" href="img/icono.png">
+<link rel="preload" href="fonts/instrument-serif-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-serif-400-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/bosque.css">
+<link rel="stylesheet" href="css/copa.css">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("mov");try{if(document.createElement("canvas").getContext("webgl2"))document.documentElement.classList.add("con3d")}catch(e){}</script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<div class="avance" aria-hidden="true"></div>
+
+<header class="cabecera">
+  <a class="marca" href="#inicio" translate="no"><img src="img/logo-240.webp" width="240" height="188" alt="Bambú Restaurante Bar, ir al inicio"></a>
+  <nav aria-label="Principal">
+    <a href="#historia">El lugar</a>
+    <a href="#carta">Menú</a>
+    <a href="#casa">De la casa</a>
+    <a href="#temporadas">Temporadas</a>
+    <a href="#visita">Visítanos</a>
+  </nav>
+  <a class="boton claro chico" href="#visita" data-whatsapp="Hola, quiero reservar una mesa en Bambú.">Reservar<span class="flecha" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+</header>
+
+<main id="contenido">
+<section class="portada" id="inicio">
+  <div class="portada-marco">
+  <div class="portada-centro">
+    <p class="insignia">
+      <span data-para="normal">Restaurante bar en Progreso de Obregón</span>
+      <span data-para="septiembre">Septiembre mexicano en Bambú</span>
+      <span data-para="octubre">Octubre de Halloween en Bambú</span>
+      <span data-para="diciembre">Ya es Navidad en Bambú</span>
+    </p>
+    <h1>Del primer café a la última copa</h1>
+    <p class="bajada">Desayunos con refil, cortes, mariscos y coctelería bajo lámparas de mimbre, en el centro de Progreso de Obregón.</p>
+    <div class="acciones">
+      <a class="boton claro" href="#visita" data-whatsapp="Hola, quiero reservar una mesa en Bambú.">Reservar mesa<span class="flecha" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+      <a class="boton linea" href="#carta">Ver el menú</a>
+    </div>
+  </div>
+  <div class="copa-caja">
+    <canvas id="copa" aria-hidden="true"></canvas>
+    <div class="copa-pie">
+      <p class="trago"><span>Margarita</span> <b class="precio">$110</b></p>
+      <ol class="tragos" aria-label="Cambiar de trago">
+        <li><button type="button" data-precio="110" aria-current="true">Margarita</button></li>
+        <li><button type="button" data-precio="110">Paloma</button></li>
+        <li><button type="button" data-precio="110">Tequila sunrise</button></li>
+        <li><button type="button" data-precio="75">Mojito</button></li>
+        <li><button type="button" data-precio="135">Vampiro</button></li>
+      </ol>
+    </div>
+  </div>
+  </div>
+</section>
+
+<section class="historia" id="historia">
+  <figure class="historia-foto" data-rev="foto"><img src="img/entrada.webp" srcset="img/entrada-800.webp 800w, img/entrada.webp 965w" sizes="(max-width:1000px) 92vw, 44vw" width="965" height="1385" alt="Entrada de Bambú con su letrero y un bambú alto junto a la puerta" loading="lazy">
+    <blockquote>Se entra entre bambú.</blockquote></figure>
+  <div>
+    <h2 data-rev>Un jardín de bambú en el centro de Progreso.</h2>
+    <p class="capitular" data-rev>Muro de troncos cubierto de hojas, lámparas tejidas y mesas con mantel rojo. Un espacio abierto para desayunar con calma, comer en familia y quedarse a la copa.</p>
+  </div>
+</section>
+
+<section class="carta" id="carta">
+  <div class="titular" data-rev>
+    <h2>El menú</h2>
+    <p>De los chilaquiles de la mañana al molcajete de la tarde. Precios en pesos mexicanos.</p>
+  </div>
+  <div class="pestanas" role="tablist" aria-label="Categorías del menú" hidden>
+      <button type="button" role="tab" id="tab-desayunos" aria-controls="m-desayunos">Desayunos</button>
+      <button type="button" role="tab" id="tab-entradas" aria-controls="m-entradas">Entradas y pastas</button>
+      <button type="button" role="tab" id="tab-carnes" aria-controls="m-carnes">Carnes y mariscos</button>
+      <button type="button" role="tab" id="tab-infantil" aria-controls="m-infantil">Infantil y postres</button>
+      <button type="button" role="tab" id="tab-bebidas" aria-controls="m-bebidas">Bebidas</button>
+      <button type="button" role="tab" id="tab-bar" aria-controls="m-bar">Coctelería y cerveza</button>
+  </div>
+  <div class="carta-cuerpo">
+    <div class="vistas">
+      <figure data-vista="desayunos"><img src="img/club-sandwich.webp" width="700" height="510" alt="Club sándwich con papas y café" loading="lazy"><figcaption>Desayunos con refil de café</figcaption></figure>
+      <figure data-vista="entradas"><img src="img/salon.webp" srcset="img/salon-800.webp 800w, img/salon.webp 1190w" sizes="(max-width:1000px) 92vw, 36vw" width="1190" height="850" alt="Mesas del salón entre troncos y helechos" loading="lazy"><figcaption>Para compartir al centro</figcaption></figure>
+      <figure data-vista="carnes"><img src="img/hamburguesas.webp" srcset="img/hamburguesas-800.webp 800w, img/hamburguesas.webp 1400w" sizes="(max-width:1000px) 92vw, 36vw" width="1400" height="915" alt="Hamburguesas con papas sobre tabla" loading="lazy"><figcaption>Del grill y del mar</figcaption></figure>
+      <figure data-vista="infantil"><img src="img/pastel.webp" width="792" height="866" alt="Pastel helado con dos cafés" loading="lazy"><figcaption>El final dulce</figcaption></figure>
+      <figure data-vista="bebidas"><img src="img/malteada.webp" width="480" height="760" alt="Malteada de fresa" loading="lazy"><figcaption>Frías y preparadas</figcaption></figure>
+      <figure data-vista="bar"><img src="img/tequila.webp" srcset="img/tequila-800.webp 800w, img/tequila.webp 1080w" sizes="(max-width:1000px) 92vw, 36vw" width="1080" height="1350" alt="Tequila y trago tricolor" loading="lazy"><figcaption>De la barra</figcaption></figure>
+    </div>
+    <script>/* Las fotos del menú esperan a su pestaña; js/sitio.js las pide. Sin JavaScript bajan todas. */document.querySelectorAll(".vistas img").forEach(function(i){i.dataset.src=i.getAttribute("src");if(i.hasAttribute("srcset"))i.dataset.srcset=i.getAttribute("srcset");i.removeAttribute("srcset");i.removeAttribute("src")})</script>
+    <div class="paneles">
+      <div class="panel" id="m-desayunos">
+        <h3 class="panel-titulo">Desayunos</h3>
+        <p class="nota">Todos los desayunos incluyen refil de café.</p>
+        <ul>
+          <li><div><h4>Coctel de frutas</h4><span class="precio">$69</span></div><p>Con granola, yogurt, miel o maple al gusto</p></li>
+          <li><div><h4>Hot cakes, 3 piezas</h4><span class="precio">$95</span></div><p>Con frutos rojos y mermelada</p></li>
+          <li><div><h4>Chilaquiles</h4><span class="precio">$95</span></div><p>Rojos o verdes, con pollo o huevo, aguacate, crema, queso y cilantro</p></li>
+          <li><div><h4>Chilaquiles ejecutivos</h4><span class="precio">$135</span></div><p>Con arrachera o milanesa de pollo o res</p></li>
+          <li><div><h4>Huevos al gusto</h4><span class="precio">$98</span></div><p>A la mexicana, con jamón, al albañil, con tocino, divorciados, revueltos o estrellados, con frijoles y totopos</p></li>
+          <li><div><h4>Enchiladas Bambú</h4><span class="precio">$125</span></div><p>Orden de enchiladas con huevos al gusto</p></li>
+          <li><div><h4>Cereal con leche</h4><span class="precio">$38</span></div></li>
+        </ul>
+        <ul>
+          <li><div><h4>Enchiladas</h4><span class="precio">$95</span></div><p>Rojas o verdes, con pollo o huevo</p></li>
+          <li><div><h4>Enchiladas ejecutivas</h4><span class="precio">$135</span></div><p>Con arrachera o milanesa de pollo o res</p></li>
+          <li><div><h4>Molletes, 3 piezas</h4><span class="precio">$135</span></div><p>Pan artesanal con arrachera, chistorra, chorizo o mixtos</p></li>
+          <li><div><h4>Omelette clásico</h4><span class="precio">$95</span></div><p>Jamón y queso, con frijoles y totopos</p></li>
+          <li><div><h4>Omelette fit</h4><span class="precio">$105</span></div><p>Espinaca o champiñón con queso</p></li>
+          <li><div><h4>Club sándwich</h4><span class="precio">$120</span></div><p>Pollo o jamón de pavo en pan artesanal, con papas</p></li>
+        </ul>
+      </div>
+      <div class="panel" id="m-entradas">
+        <h3 class="panel-titulo">Entradas y pastas</h3>
+        <h3>Para empezar</h3>
+        <ul>
+          <li><div><h4>Guacamole 250 g</h4><span class="precio">$75</span></div><p>Picoso o no picoso</p></li>
+          <li><div><h4>Papas a la francesa</h4><span class="precio">$50</span></div></li>
+          <li><div><h4>Queso fundido natural</h4><span class="precio">$105</span></div></li>
+          <li><div><h4>Queso fundido preparado</h4><span class="precio">$135</span></div><p>Con chorizo argentino, camarón o chistorra</p></li>
+          <li><div><h4>Tostada de camarón</h4><span class="precio">$85</span></div><p>Por pieza</p></li>
+          <li><div><h4>Tostada de pulpo</h4><span class="precio">$90</span></div><p>Por pieza</p></li>
+          <li><div><h4>Tostada de ceviche</h4><span class="precio">$75</span></div><p>Por pieza</p></li>
+          <li><div><h4>Tacos gobernador estilo Nayarit</h4><span class="precio">$145</span></div><p>Con camarón, orden de 3</p></li>
+          <li><div><h4>Tacos de pulpo</h4><span class="precio">$160</span></div><p>Orden de 3</p></li>
+          <li><div><h4>Tacos de pescado</h4><span class="precio">$145</span></div><p>Orden de 2 con guarniciones</p></li>
+        </ul>
+        <h3>Pastas, sopas y caldos</h3>
+        <ul>
+          <li><div><h4>Pasta Alfredo</h4><span class="precio">$125</span></div><p>Fettuccine, champiñón, jamón y parmesano</p></li>
+          <li><div><h4>Fettuccine Bambú</h4><span class="precio">$125</span></div><p>Camarón, jitomate cherry, parmesano y salsa de poblano</p></li>
+          <li><div><h4>Spaghetti a la marinara</h4><span class="precio">$125</span></div><p>Con pollo a la plancha</p></li>
+          <li><div><h4>Pasta penne</h4><span class="precio">$125</span></div><p>Tocino, parmesano y salsa de champiñones</p></li>
+          <li><div><h4>Sopa azteca</h4><span class="precio">$110</span></div><p>Tortilla, crema, queso, aguacate y chicharrón</p></li>
+          <li><div><h4>Crema Bambú</h4><span class="precio">$115</span></div><p>Con pollo deshebrado y vegetales</p></li>
+          <li><div><h4>Caldo de camarón</h4><span class="precio">$230</span></div></li>
+          <li><div><h4>Caldo de pescado</h4><span class="precio">$215</span></div></li>
+          <li><div><h4>Caldo de mariscos</h4><span class="precio">$250</span></div></li>
+        </ul>
+      </div>
+      <div class="panel" id="m-carnes">
+        <h3 class="panel-titulo">Carnes y mariscos</h3>
+        <h3>Especialidades</h3>
+        <ul>
+          <li><div><h4>Molcajete Bambú</h4><span class="precio">$350</span></div><p>Arrachera, camarones empanizados, chistorra, cebollitas, aguacate, queso panela y salsa de chipotle</p></li>
+          <li><div><h4>Piña rellena estilo Nayarit</h4><span class="precio">$350</span></div><p>Mariscos en salsa diabla, gratinados con la mezcla de la casa</p></li>
+          <li><div><h4>Trilogía del Bambú</h4><span class="precio">$345</span></div><p>Costilla de cerdo, arrachera y pechuga, con guacamole y papas</p></li>
+          <li><div><h4>Aguachile de rib eye</h4><span class="precio">$295</span></div><p>Rib eye al grill en salsa de aguachile, pepino, cebolla morada y aguacate</p></li>
+        </ul>
+        <h3>Cortes y carnes</h3>
+        <ul>
+          <li><div><h4>New York</h4><span class="precio">$300</span></div><p>Al grill, con puré de papa y vegetales asados</p></li>
+          <li><div><h4>Rib eye</h4><span class="precio">$310</span></div><p>Al grill, con salsa de setas y encurtido de vegetales</p></li>
+          <li><div><h4>T-Bone</h4><span class="precio">$315</span></div><p>Con verduras al vapor y chiles toreados</p></li>
+          <li><div><h4>Arrachera</h4><span class="precio">$280</span></div><p>Con papas, nopales, chiles toreados y cebollitas</p></li>
+          <li><div><h4>Plato huasteco</h4><span class="precio">$365</span></div><p>Cecina, pollo, chorizo, enchiladas rojas y verdes, queso panela, frijoles y nopal</p></li>
+        </ul>
+        <h3>Mariscos</h3>
+        <p class="nota">Cualquier alimento en crudo es responsabilidad del comensal que lo solicite.</p>
+        <ul>
+          <li><div><h4>Salmón al gusto</h4><span class="precio">$280</span></div><p>Con arroz y verduras al vapor</p></li>
+          <li><div><h4>Filete de pescado al gusto</h4><span class="precio">$235</span></div><p>Con arroz y ensalada</p></li>
+          <li><div><h4>Mojarra al gusto</h4><span class="precio">$250</span></div><p>Con arroz y papas cambray</p></li>
+          <li><div><h4>Camarones al gusto</h4><span class="precio">$269</span></div><p>Mantequilla, mojo de ajo, ajillo, diabla, chipotle, zarandeados o empanizados</p></li>
+          <li><div><h4>Coctel de camarón</h4><span class="precio">$175</span></div></li>
+        </ul>
+      </div>
+      <div class="panel" id="m-infantil">
+        <h3 class="panel-titulo">Infantil y postres</h3>
+        <h3>Menú infantil</h3>
+        <p class="nota">Con papas a la francesa, agua del día y helado de la casa.</p>
+        <ul>
+          <li><div><h4>Filete empanizado</h4><span class="precio">$135</span></div></li>
+          <li><div><h4>Pechuga empanizada</h4><span class="precio">$135</span></div></li>
+          <li><div><h4>Nuggets de pollo</h4><span class="precio">$135</span></div></li>
+          <li><div><h4>Hamburguesa</h4><span class="precio">$145</span></div></li>
+        </ul>
+        <h3>Postres</h3>
+        <ul>
+          <li><div><h4>Flan napolitano</h4><span class="precio">$75</span></div></li>
+          <li><div><h4>Plátanos machos</h4><span class="precio">$69</span></div></li>
+          <li><div><h4>Rebanada de pastel</h4><span class="precio">$65</span></div></li>
+          <li><div><h4>Pastel helado</h4><span class="precio">$60</span></div></li>
+          <li><div><h4>Duraznos en almíbar</h4><span class="precio">$60</span></div></li>
+          <li><div><h4>Helado</h4><span class="precio">$90</span></div></li>
+        </ul>
+      </div>
+      <div class="panel" id="m-bebidas">
+        <h3 class="panel-titulo">Bebidas</h3>
+        <h3>Frías y preparadas</h3>
+        <ul>
+          <li><div><h4>Frappé</h4><span class="precio">$95</span></div><p>Chocolate, mazapán, vainilla u Oreo</p></li>
+          <li><div><h4>Licuado</h4><span class="precio">$75</span></div><p>Fresa, chocolate, plátano o melón</p></li>
+          <li><div><h4>Malteada</h4><span class="precio">$75</span></div><p>Fresa, vainilla, chocolate o mazapán</p></li>
+          <li><div><h4>Jugo de naranja chico</h4><span class="precio">$65</span></div></li>
+          <li><div><h4>Jugo de naranja grande</h4><span class="precio">$95</span></div></li>
+          <li><div><h4>Copa de limonada o naranjada</h4><span class="precio">$65</span></div></li>
+          <li><div><h4>Jarra de limonada 2 L</h4><span class="precio">$195</span></div></li>
+          <li><div><h4>Jarra de naranjada 2 L</h4><span class="precio">$196</span></div></li>
+          <li><div><h4>Granizado</h4><span class="precio">$85</span></div></li>
+          <li><div><h4>Chamoyada</h4><span class="precio">$85</span></div></li>
+          <li><div><h4>Soda italiana</h4><span class="precio">$75</span></div></li>
+          <li><div><h4>Rusa</h4><span class="precio">$70</span></div></li>
+          <li><div><h4>Mineral preparada</h4><span class="precio">$45</span></div></li>
+        </ul>
+        <h3>Refrescos y aguas</h3>
+        <ul>
+          <li><div><h4>Agua del día 1 L</h4><span class="precio">$45</span></div></li>
+          <li><div><h4>Agua del día 2 L</h4><span class="precio">$75</span></div></li>
+          <li><div><h4>Refresco de sabor 355 ml</h4><span class="precio">$30</span></div></li>
+          <li><div><h4>Coca-Cola de vidrio</h4><span class="precio">$35</span></div></li>
+          <li><div><h4>Coca-Cola 600 ml</h4><span class="precio">$40</span></div></li>
+          <li><div><h4>Jugo del Valle</h4><span class="precio">$30</span></div></li>
+          <li><div><h4>Tuze Tea</h4><span class="precio">$27</span></div></li>
+          <li><div><h4>Agua Ciel 600 ml</h4><span class="precio">$25</span></div></li>
+          <li><div><h4>Agua mineral 355 ml</h4><span class="precio">$30</span></div></li>
+          <li><div><h4>Powerade</h4><span class="precio">$45</span></div></li>
+          <li><div><h4>Boing de vidrio</h4><span class="precio">$30</span></div></li>
+        </ul>
+      </div>
+      <div class="panel" id="m-bar">
+        <h3 class="panel-titulo">Coctelería y cerveza</h3>
+        <h3>De la casa</h3>
+        <ul>
+          <li><div><h4>Bambú &amp; Beer</h4><span class="precio">$115</span></div></li>
+          <li><div><h4>Bambú Dance</h4><span class="precio">$145</span></div></li>
+        </ul>
+        <h3>Tequila</h3>
+        <ul>
+          <li><div><h4>Charro negro</h4><span class="precio">$110</span></div></li>
+          <li><div><h4>Margarita</h4><span class="precio">$110</span></div></li>
+          <li><div><h4>Paloma</h4><span class="precio">$110</span></div></li>
+          <li><div><h4>Matador</h4><span class="precio">$110</span></div></li>
+          <li><div><h4>Tequila sunrise</h4><span class="precio">$110</span></div></li>
+        </ul>
+        <h3>Ron</h3>
+        <ul>
+          <li><div><h4>Cuba libre</h4><span class="precio">$110</span></div></li>
+          <li><div><h4>Piña colada</h4><span class="precio">$120</span></div></li>
+          <li><div><h4>Mojito</h4><span class="precio">$75</span></div></li>
+          <li><div><h4>Daiquirí</h4><span class="precio">$110</span></div></li>
+        </ul>
+        <h3>Vodka</h3>
+        <ul>
+          <li><div><h4>Desarmador</h4><span class="precio">$125</span></div></li>
+          <li><div><h4>Pantera rosa</h4><span class="precio">$110</span></div></li>
+          <li><div><h4>Lemon red</h4><span class="precio">$95</span></div></li>
+          <li><div><h4>Cosmopolitan</h4><span class="precio">$110</span></div></li>
+        </ul>
+        <h3>Mezcal y brandy</h3>
+        <ul>
+          <li><div><h4>Vampiro</h4><span class="precio">$135</span></div></li>
+          <li><div><h4>Negroni</h4><span class="precio">$115</span></div></li>
+          <li><div><h4>París de noche</h4><span class="precio">$120</span></div></li>
+          <li><div><h4>Alexander</h4><span class="precio">$125</span></div></li>
+          <li><div><h4>Brandy en las rocas</h4><span class="precio">$110</span></div></li>
+        </ul>
+        <h3>Whisky y digestivos</h3>
+        <ul>
+          <li><div><h4>Mint julep</h4><span class="precio">$135</span></div></li>
+          <li><div><h4>John Collins</h4><span class="precio">$135</span></div></li>
+          <li><div><h4>Whisky en las rocas</h4><span class="precio">$135</span></div></li>
+          <li><div><h4>Licor 43</h4><span class="precio">$90</span></div></li>
+          <li><div><h4>Baileys</h4><span class="precio">$99</span></div></li>
+          <li><div><h4>Kahlúa</h4><span class="precio">$85</span></div></li>
+        </ul>
+        <h3>Cerveza</h3>
+        <ul>
+          <li><div><h4>Media natural</h4><span class="precio">$65</span></div></li>
+          <li><div><h4>Michelada 1/2</h4><span class="precio">$80</span></div></li>
+          <li><div><h4>Chelada 1/2</h4><span class="precio">$70</span></div></li>
+          <li><div><h4>Cubana 1/2</h4><span class="precio">$80</span></div></li>
+          <li><div><h4>Litro</h4><span class="precio">$110</span></div></li>
+          <li><div><h4>Michelada 1 L</h4><span class="precio">$120</span></div></li>
+          <li><div><h4>Camaronchela</h4><span class="precio">$180</span></div></li>
+          <li><div><h4>Cubeta de 6</h4><span class="precio">$300</span></div><p>Corona, Modelo, Victoria, XX, Indio o Tecate</p></li>
+        </ul>
+      </div>
+      <p class="nota">Precios sujetos a cambio. Cualquier alimento en crudo es responsabilidad del comensal que lo solicite.</p>
+    </div>
+  </div>
+</section>
+
+<section class="casa" id="casa">
+  <div class="titular" data-rev>
+    <h2>De la casa</h2>
+    <p>Para compartir, para celebrar la temporada y para la sobremesa.</p>
+  </div>
+  <article class="plato ">
+    <figure data-rev="foto"><img src="img/hamburguesas.webp" srcset="img/hamburguesas-800.webp 800w, img/hamburguesas.webp 1400w" sizes="(max-width:1000px) 92vw, 52vw" width="1400" height="915" alt="Dos hamburguesas con jalapeño, papas y dos bebidas" loading="lazy"><figcaption>La mesa de dos</figcaption></figure>
+    <div data-rev>
+      <h3>Hamburguesas con todo y papas.</h3>
+      <p>Pan con ajonjolí, jalapeño arriba y papas en la tabla, con sus bebidas al lado.</p>
+    </div>
+  </article>
+  <article class="plato inv">
+    <figure data-rev="foto"><img src="img/chile-nogada.webp" srcset="img/chile-nogada-800.webp 800w, img/chile-nogada.webp 1080w" sizes="(max-width:1000px) 92vw, 52vw" width="1080" height="1060" alt="Chile en nogada con granada, nuez y plátano frito" loading="lazy"><figcaption>Septiembre</figcaption></figure>
+    <div data-rev>
+      <h3>Chile en nogada, sabor de mes patrio.</h3>
+      <p>Bañado en nogada y servido con granada, nuez y rodajas de plátano frito.</p>
+    </div>
+  </article>
+  <article class="plato ">
+    <figure data-rev="foto"><img src="img/pastel.webp" width="792" height="866" alt="Pastel helado con chocolate y dos cafés junto al menú de Bambú" loading="lazy"><figcaption>Postre</figcaption></figure>
+    <div data-rev>
+      <h3>Pastel helado y un café sin prisa.</h3>
+      <p>El final de la comida, con chocolate, crema y cereza. El pastel helado cuesta $60.</p>
+    </div>
+  </article>
+  <dl class="especiales">
+    <div data-rev><dt>Molcajete Bambú <span class="precio">$350</span></dt><dd>Arrachera, camarones empanizados, chistorra, cebollitas, aguacate, queso panela y salsa de chipotle.</dd></div>
+    <div data-rev><dt>Piña rellena estilo Nayarit <span class="precio">$350</span></dt><dd>Mariscos en salsa diabla, gratinados con la mezcla de la casa.</dd></div>
+    <div data-rev><dt>Trilogía del Bambú <span class="precio">$345</span></dt><dd>Costilla de cerdo, arrachera y pechuga, con guacamole y papas.</dd></div>
+    <div data-rev><dt>Aguachile de rib eye <span class="precio">$295</span></dt><dd>Rib eye al grill en salsa de aguachile de la casa, pepino, cebolla morada y aguacate.</dd></div>
+  </dl>
+</section>
+
+<section class="inmersiva">
+  <div class="fondo" data-par="0.18"><img src="img/entrada.webp" srcset="img/entrada-800.webp 800w, img/entrada.webp 965w" sizes="100vw" width="965" height="1385" alt="" loading="lazy"></div>
+  <div class="inmersiva-texto">
+    <h2 data-rev="palabras">Sombra de bambú, mesas sin prisa y luces de mimbre.</h2>
+    <p data-rev>Desayunos con refil, menú infantil, eventos y espacio libre de humo.</p>
+  </div>
+</section>
+
+<section class="galeria" id="temporadas">
+  <div class="titular" data-rev>
+    <h2>Temporadas</h2>
+    <p>Bambú cambia con las temporadas y saca cosas nuevas. Pregunta qué hay ahora.</p>
+  </div>
+  <div class="epocas">
+    <article class="epoca" data-epoca="septiembre" data-rev>
+      <img src="img/tequila.webp" srcset="img/tequila-800.webp 800w, img/tequila.webp 1080w" sizes="(max-width:1000px) 92vw, 46vw" width="1080" height="1350" alt="Tequila y un trago verde, blanco y rojo frente al menú de Bambú" loading="lazy">
+      <div><h3>Septiembre</h3><p>Mes patrio: decoración tricolor y sabores como el chile en nogada.</p></div>
+    </article>
+    <article class="epoca sin-foto" data-epoca="octubre" data-rev>
+      <svg class="luna" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="90" r="58"/><path class="m" d="M42 64q12-10 20 2 6-8 10 0 8-12 20-2-10 2-12 10-8-6-8 4-6-8-14-2 0-10-16-12zM120 118q8-7 14 1 4-5 7 0 5-8 14-1-7 1-8 7-5-4-6 3-4-6-10-1 0-7-11-9z"/></svg>
+      <div><h3>Octubre</h3><p>Llega Halloween y el lugar se transforma para la temporada.</p></div>
+    </article>
+    <article class="epoca" data-epoca="diciembre" data-rev>
+      <img src="img/cafe.webp" srcset="img/cafe-800.webp 800w, img/cafe.webp 1200w" sizes="(max-width:1000px) 92vw, 46vw" width="1200" height="1330" alt="Taza sobre mantel rojo con las lámparas del salón encendidas" loading="lazy">
+      <div><h3>Diciembre</h3><p>Navidad y Año Nuevo: reuniones, posadas y brindis en la mesa.</p>
+        <div id="cenas" hidden><p>Cenas por pedido: pastas, lomo, pierna y costillas de cerdo, pavo relleno, salmón, camarones y ensaladas.</p>
+          <a class="boton claro chico" href="#visita" data-whatsapp="Hola, quiero pedir una cena de Navidad o Año Nuevo.">Pedir mi cena<span class="flecha" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></div></div>
+    </article>
+  </div>
+</section>
+
+<section class="visita" id="visita">
+  <div>
+    <h2 data-rev>Visítanos</h2>
+    <p data-rev>Cumpleaños, comidas de trabajo, presentaciones o una tarde cualquiera. Cuéntanos la fecha y cuántos serán.</p>
+    <dl class="datos" data-rev>
+      <div><dt>Dirección</dt><dd>Emiliano Zapata #65, Col. Centro<br>Progreso de Obregón, Hgo.<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Emiliano+Zapata+65%2C+Progreso+de+Obreg%C3%B3n%2C+Hidalgo" target="_blank" rel="noopener">Cómo llegar</a></dd></div>
+      <div><dt>Horarios</dt><dd id="dato-horarios">Por confirmar</dd></div>
+      <div><dt>Reservaciones</dt><dd id="dato-telefonos">Teléfono por confirmar</dd></div>
+      <div><dt>Redes</dt><dd><a href="https://www.facebook.com/search/top?q=Restaurante%20Bambu%20Progreso%20de%20Obreg%C3%B3n" target="_blank" rel="noopener">Restaurante Bambu en Facebook</a></dd></div>
+    </dl>
+    <div class="acciones" data-rev><a class="boton claro" href="#visita" data-whatsapp="Hola, quiero reservar una mesa en Bambú.">Reservar mesa<span class="flecha" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a><a class="boton linea" href="#visita" data-whatsapp="Hola, quiero información para un evento en Bambú.">Preguntar por un evento</a></div>
+    <p class="nota" id="aviso-whatsapp">El WhatsApp está por confirmar. Mientras tanto, búscanos en Facebook.</p>
+  </div>
+  <figure data-rev="foto"><img src="img/barra.webp" width="875" height="1095" alt="Barra de madera con el letrero de Bambú Restaurante Bar y repisas de botellas" loading="lazy"></figure>
+</section>
+</main>
+
+<footer>
+  <div class="pie">
+    <img src="img/logo-600.webp" width="600" height="471" alt="Logo de Bambú Restaurante Bar" loading="lazy">
+  </div>
+  <p class="nota">La copa de la portada es una ilustración 3D; la presentación puede variar.</p>
+  <p class="nota">Progreso de Obregón, Hidalgo. Venta de alcohol solo a mayores de 18 años. Evita el exceso.</p>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/sitio.js"></script>
+<script src="js/bosque.js"></script>
+<script type="module" src="js/copa.js" onerror="document.documentElement.classList.remove('con3d')"></script>
+</body>
+</html>

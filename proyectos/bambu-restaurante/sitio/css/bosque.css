@@ -1,0 +1,46 @@
+/* Bosque de bambú: capas decorativas que rodean el contenido. Se crean en js/bosque.js */
+body{background:#0B1109}
+body::before{background:radial-gradient(60% 50% at 8% 12%,rgb(160 108 34/.2),transparent 70%),radial-gradient(80% 70% at 50% 110%,rgb(70 110 45/.3),transparent 70%),radial-gradient(45% 60% at 92% 40%,rgb(95 130 60/.2),transparent 70%)}
+
+.selva,.follaje{pointer-events:none;overflow:clip}
+.selva i,.follaje i,.brote{position:absolute;display:block;background:center/contain no-repeat;pointer-events:none}
+
+/* Al fondo: cañas lejanas, detrás de todo */
+.selva{position:fixed;inset:-8% 0;z-index:-1}
+.selva i{bottom:0;height:var(--h);aspect-ratio:3/10;left:var(--x);translate:-50% var(--y,0);opacity:var(--o);filter:blur(var(--b)) brightness(.75);transform-origin:50% 100%}
+
+/* En cada sección: cañas cercanas detrás del texto */
+main>section,footer{position:relative;isolation:isolate}
+main>section:not(.portada),footer{overflow:clip}
+.follaje{position:absolute;inset:0;z-index:-1}
+.inmersiva .follaje{z-index:0}
+.follaje .cana{bottom:-3%;height:var(--h,108%);width:clamp(160px,24vw,360px);background-size:100% auto;background-repeat:repeat-y;left:var(--x);translate:-50% 0;opacity:var(--o,.55);transform-origin:50% 100%}
+.follaje .rama{width:clamp(200px,30vw,460px);aspect-ratio:46/34;top:-12px;opacity:var(--o,.9);transform-origin:0 0}
+.follaje .rama.izq{left:-10px}
+.follaje .rama.der{right:-10px;scale:-1 1;transform-origin:50% 0}
+
+/* Delante del texto: brotes que se asoman sobre los títulos */
+main h1,main h2,.gigante{position:relative}
+main h2{width:fit-content;max-width:100%}
+.brote{z-index:2;width:clamp(90px,11vw,170px);aspect-ratio:46/34;filter:drop-shadow(0 6px 8px rgb(0 0 0/.5));transform-origin:0 0}
+.brote.a{top:-.55em;right:-.6em;scale:-1 1;transform-origin:50% 0}
+.brote.b{bottom:-.6em;left:-.75em;rotate:-12deg;width:clamp(70px,8vw,120px)}
+
+.mov .selva i{animation:viento var(--s) ease-in-out var(--r) infinite alternate}
+.mov .follaje .cana{animation:viento var(--s,9s) ease-in-out var(--r,0s) infinite alternate}
+.mov .follaje .rama,.mov .brote{animation:hojear var(--s,5s) ease-in-out var(--r,0s) infinite alternate}
+.lejos .follaje i,.lejos .brote,.lejos .lluvia i{animation-play-state:paused}
+.quieto .selva i,.quieto .follaje i,.quieto .brote{animation-play-state:paused!important}
+@keyframes viento{from{rotate:-1.1deg}to{rotate:1.4deg}}
+@keyframes hojear{from{transform:rotate(-3deg)}to{transform:rotate(4deg)}}
+
+@media(max-width:700px){
+  .follaje .cana{opacity:calc(var(--o,.55)*.75);width:150px}
+  .follaje .rama{width:190px}
+  .brote{width:80px}
+  .brote.a{right:-.2em}
+  .brote.b{display:none}
+}
+
+/* Sombra arriba para que el logo se lea cuando el texto pasa por debajo */
+.cabecera::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:-12px;height:120px;background:linear-gradient(rgb(8 13 7/.92) 45%,transparent);pointer-events:none}
