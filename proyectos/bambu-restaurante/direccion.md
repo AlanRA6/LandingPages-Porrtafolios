@@ -89,3 +89,15 @@ Se quitaron las 4 fotos circulares de la portada de `sitio/` y entró la copa 3D
 
 ## Rendimiento (2026-12-20)
 Sin cambios visuales. La copa se arma por partes y precompila todo al entrar (`js/copa.js`). Las animaciones del bosque se pausan en las secciones que no se ven (clase `lejos`). Hay fotos de 800 px con `srcset` y logos de 240 y 600 px. Las fotos del menú bajan solo al abrir su pestaña (script en línea después de `.vistas`). Versión anterior en `versiones/v8`.
+
+## Paso a React (2026-12-26)
+Las tres páginas pasaron de HTML y JavaScript puros a React con Vite, a petición del usuario y sin cambios de diseño. Las rutas `js/`, `css/` e `img/` que se mencionan arriba ahora son `src/escenas/`, `src/css/` y `public/img/`. Menú y datos en `comun/`. La versión sin React está en el commit `04970e1`.
+
+## Propuesta Sobremesa (2026-12-26)
+En `propuestas/sobremesa/`. Referencia de estilo del usuario: `referencias/1-inspiracion/estilo-elegante-oscuro/`; se tomó el estilo, no la página ni sus textos.
+- **De la referencia:** negro y grafito alternados, títulos finos en mayúsculas, caligrafía dorada, líneas delgadas, pies de foto beige y tarjeta clara al final.
+- **Propio de Bambú:** los aros de la portada nacen del letrero redondo de la barra y las fotos se abren en círculo.
+- **Tipografías:** Jost y Italianno.
+- **Fotos:** las mismas del restaurante, igualadas a una luz cálida y oscura. En la barra se oscurecieron el monitor, los cables y el refrigerador; en la mesa se borró un cigarro.
+- Sin 3D.
+- **Animación de inicio:** el logo se arma con sus propias piezas (cañas, hojas, copa, gota, letras) y el fondo se cierra en círculo hasta ser el letrero de la barra. Tiempos y orden en `src/Splash.jsx`; si cambia la foto de portada hay que ajustar `LETRERO`. Se salta con un toque o una tecla y no sale con movimiento reducido.

@@ -1,14 +1,14 @@
-"""Genera menu.html (una .pagina por hoja, 1240x1754) a partir de datos.py."""
+"""Genera menu.html (una .pagina por hoja, 1240x1754) a partir de comun/menu.json."""
 import html
+import runpy
 from pathlib import Path
 
 aqui = Path(__file__).parent
-ns = {}
-exec((aqui / 'datos.py').read_text(encoding='utf-8'), ns)
+ns = runpy.run_path(str(aqui / 'datos.py'))
 g = {t or k: (t, r, n) for k, _, grupos in ns['menu'] for t, r, n in grupos}
 por_clave = {k: grupos for k, _, grupos in ns['menu']}
 e = html.escape
-IMG = '../sitio/img/'
+IMG = '../sitio/public/img/'
 
 def bloque(titulo, rows, nota='', clase=''):
     out = [f'<section class="grupo {clase}">']
@@ -56,9 +56,9 @@ paginas = [
 ]
 
 CSS = '''
-@font-face{font-family:Titulo;src:url(../sitio/fonts/instrument-serif-400-latin.woff2)}
-@font-face{font-family:Titulo;font-style:italic;src:url(../sitio/fonts/instrument-serif-400-italic-latin.woff2)}
-@font-face{font-family:Figtree;font-weight:400 700;src:url(../sitio/fonts/figtree-latin.woff2)}
+@font-face{font-family:Titulo;src:url(../sitio/src/fonts/instrument-serif-400-latin.woff2)}
+@font-face{font-family:Titulo;font-style:italic;src:url(../sitio/src/fonts/instrument-serif-400-italic-latin.woff2)}
+@font-face{font-family:Figtree;font-weight:400 700;src:url(../sitio/src/fonts/figtree-latin.woff2)}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#333;font-family:Figtree,sans-serif}
 .pagina{position:relative;width:1240px;height:1754px;overflow:hidden;background:#0E0D09;color:#FBF5DC;display:flex;flex-direction:column;margin:0 auto 24px}

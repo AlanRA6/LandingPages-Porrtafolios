@@ -1,0 +1,164 @@
+[
+ {"clave": "desayunos", "titulo": "Desayunos", "grupos": [
+  {"titulo": "", "nota": "Todos los desayunos incluyen refil de café.", "platillos": [
+   {"nombre": "Coctel de frutas", "precio": 69, "detalle": "Con granola, yogurt, miel o maple al gusto"},
+   {"nombre": "Hot cakes, 3 piezas", "precio": 95, "detalle": "Con frutos rojos y mermelada"},
+   {"nombre": "Chilaquiles", "precio": 95, "detalle": "Rojos o verdes, con pollo o huevo, aguacate, crema, queso y cilantro"},
+   {"nombre": "Chilaquiles ejecutivos", "precio": 135, "detalle": "Con arrachera o milanesa de pollo o res"},
+   {"nombre": "Huevos al gusto", "precio": 98, "detalle": "A la mexicana, con jamón, al albañil, con tocino, divorciados, revueltos o estrellados, con frijoles y totopos"},
+   {"nombre": "Enchiladas Bambú", "precio": 125, "detalle": "Orden de enchiladas con huevos al gusto"},
+   {"nombre": "Cereal con leche", "precio": 38}
+  ]},
+  {"titulo": "", "nota": "", "platillos": [
+   {"nombre": "Enchiladas", "precio": 95, "detalle": "Rojas o verdes, con pollo o huevo"},
+   {"nombre": "Enchiladas ejecutivas", "precio": 135, "detalle": "Con arrachera o milanesa de pollo o res"},
+   {"nombre": "Molletes, 3 piezas", "precio": 135, "detalle": "Pan artesanal con arrachera, chistorra, chorizo o mixtos"},
+   {"nombre": "Omelette clásico", "precio": 95, "detalle": "Jamón y queso, con frijoles y totopos"},
+   {"nombre": "Omelette fit", "precio": 105, "detalle": "Espinaca o champiñón con queso"},
+   {"nombre": "Club sándwich", "precio": 120, "detalle": "Pollo o jamón de pavo en pan artesanal, con papas"}
+  ]}
+ ]},
+ {"clave": "entradas", "titulo": "Entradas y pastas", "grupos": [
+  {"titulo": "Para empezar", "nota": "", "platillos": [
+   {"nombre": "Guacamole 250 g", "precio": 75, "detalle": "Picoso o no picoso"},
+   {"nombre": "Papas a la francesa", "precio": 50},
+   {"nombre": "Queso fundido natural", "precio": 105},
+   {"nombre": "Queso fundido preparado", "precio": 135, "detalle": "Con chorizo argentino, camarón o chistorra"},
+   {"nombre": "Tostada de camarón", "precio": 85, "detalle": "Por pieza"},
+   {"nombre": "Tostada de pulpo", "precio": 90, "detalle": "Por pieza"},
+   {"nombre": "Tostada de ceviche", "precio": 75, "detalle": "Por pieza"},
+   {"nombre": "Tacos gobernador estilo Nayarit", "precio": 145, "detalle": "Con camarón, orden de 3"},
+   {"nombre": "Tacos de pulpo", "precio": 160, "detalle": "Orden de 3"},
+   {"nombre": "Tacos de pescado", "precio": 145, "detalle": "Orden de 2 con guarniciones"}
+  ]},
+  {"titulo": "Pastas, sopas y caldos", "nota": "", "platillos": [
+   {"nombre": "Pasta Alfredo", "precio": 125, "detalle": "Fettuccine, champiñón, jamón y parmesano"},
+   {"nombre": "Fettuccine Bambú", "precio": 125, "detalle": "Camarón, jitomate cherry, parmesano y salsa de poblano"},
+   {"nombre": "Spaghetti a la marinara", "precio": 125, "detalle": "Con pollo a la plancha"},
+   {"nombre": "Pasta penne", "precio": 125, "detalle": "Tocino, parmesano y salsa de champiñones"},
+   {"nombre": "Sopa azteca", "precio": 110, "detalle": "Tortilla, crema, queso, aguacate y chicharrón"},
+   {"nombre": "Crema Bambú", "precio": 115, "detalle": "Con pollo deshebrado y vegetales"},
+   {"nombre": "Caldo de camarón", "precio": 230},
+   {"nombre": "Caldo de pescado", "precio": 215},
+   {"nombre": "Caldo de mariscos", "precio": 250}
+  ]}
+ ]},
+ {"clave": "carnes", "titulo": "Carnes y mariscos", "grupos": [
+  {"titulo": "Especialidades", "nota": "", "platillos": [
+   {"nombre": "Molcajete Bambú", "precio": 350, "detalle": "Arrachera, camarones empanizados, chistorra, cebollitas, aguacate, queso panela y salsa de chipotle"},
+   {"nombre": "Piña rellena estilo Nayarit", "precio": 350, "detalle": "Mariscos en salsa diabla, gratinados con la mezcla de la casa"},
+   {"nombre": "Trilogía del Bambú", "precio": 345, "detalle": "Costilla de cerdo, arrachera y pechuga, con guacamole y papas"},
+   {"nombre": "Aguachile de rib eye", "precio": 295, "detalle": "Rib eye al grill en salsa de aguachile, pepino, cebolla morada y aguacate"}
+  ]},
+  {"titulo": "Cortes y carnes", "nota": "", "platillos": [
+   {"nombre": "New York", "precio": 300, "detalle": "Al grill, con puré de papa y vegetales asados"},
+   {"nombre": "Rib eye", "precio": 310, "detalle": "Al grill, con salsa de setas y encurtido de vegetales"},
+   {"nombre": "T-Bone", "precio": 315, "detalle": "Con verduras al vapor y chiles toreados"},
+   {"nombre": "Arrachera", "precio": 280, "detalle": "Con papas, nopales, chiles toreados y cebollitas"},
+   {"nombre": "Plato huasteco", "precio": 365, "detalle": "Cecina, pollo, chorizo, enchiladas rojas y verdes, queso panela, frijoles y nopal"}
+  ]},
+  {"titulo": "Mariscos", "nota": "Cualquier alimento en crudo es responsabilidad del comensal que lo solicite.", "platillos": [
+   {"nombre": "Salmón al gusto", "precio": 280, "detalle": "Con arroz y verduras al vapor"},
+   {"nombre": "Filete de pescado al gusto", "precio": 235, "detalle": "Con arroz y ensalada"},
+   {"nombre": "Mojarra al gusto", "precio": 250, "detalle": "Con arroz y papas cambray"},
+   {"nombre": "Camarones al gusto", "precio": 269, "detalle": "Mantequilla, mojo de ajo, ajillo, diabla, chipotle, zarandeados o empanizados"},
+   {"nombre": "Coctel de camarón", "precio": 175}
+  ]}
+ ]},
+ {"clave": "infantil", "titulo": "Infantil y postres", "grupos": [
+  {"titulo": "Menú infantil", "nota": "Con papas a la francesa, agua del día y helado de la casa.", "platillos": [
+   {"nombre": "Filete empanizado", "precio": 135},
+   {"nombre": "Pechuga empanizada", "precio": 135},
+   {"nombre": "Nuggets de pollo", "precio": 135},
+   {"nombre": "Hamburguesa", "precio": 145}
+  ]},
+  {"titulo": "Postres", "nota": "", "platillos": [
+   {"nombre": "Flan napolitano", "precio": 75},
+   {"nombre": "Plátanos machos", "precio": 69},
+   {"nombre": "Rebanada de pastel", "precio": 65},
+   {"nombre": "Pastel helado", "precio": 60},
+   {"nombre": "Duraznos en almíbar", "precio": 60},
+   {"nombre": "Helado", "precio": 90}
+  ]}
+ ]},
+ {"clave": "bebidas", "titulo": "Bebidas", "grupos": [
+  {"titulo": "Frías y preparadas", "nota": "", "platillos": [
+   {"nombre": "Frappé", "precio": 95, "detalle": "Chocolate, mazapán, vainilla u Oreo"},
+   {"nombre": "Licuado", "precio": 75, "detalle": "Fresa, chocolate, plátano o melón"},
+   {"nombre": "Malteada", "precio": 75, "detalle": "Fresa, vainilla, chocolate o mazapán"},
+   {"nombre": "Jugo de naranja chico", "precio": 65},
+   {"nombre": "Jugo de naranja grande", "precio": 95},
+   {"nombre": "Copa de limonada o naranjada", "precio": 65},
+   {"nombre": "Jarra de limonada 2 L", "precio": 195},
+   {"nombre": "Jarra de naranjada 2 L", "precio": 196},
+   {"nombre": "Granizado", "precio": 85},
+   {"nombre": "Chamoyada", "precio": 85},
+   {"nombre": "Soda italiana", "precio": 75},
+   {"nombre": "Rusa", "precio": 70},
+   {"nombre": "Mineral preparada", "precio": 45}
+  ]},
+  {"titulo": "Refrescos y aguas", "nota": "", "platillos": [
+   {"nombre": "Agua del día 1 L", "precio": 45},
+   {"nombre": "Agua del día 2 L", "precio": 75},
+   {"nombre": "Refresco de sabor 355 ml", "precio": 30},
+   {"nombre": "Coca-Cola de vidrio", "precio": 35},
+   {"nombre": "Coca-Cola 600 ml", "precio": 40},
+   {"nombre": "Jugo del Valle", "precio": 30},
+   {"nombre": "Tuze Tea", "precio": 27},
+   {"nombre": "Agua Ciel 600 ml", "precio": 25},
+   {"nombre": "Agua mineral 355 ml", "precio": 30},
+   {"nombre": "Powerade", "precio": 45},
+   {"nombre": "Boing de vidrio", "precio": 30}
+  ]}
+ ]},
+ {"clave": "bar", "titulo": "Coctelería y cerveza", "grupos": [
+  {"titulo": "De la casa", "nota": "", "platillos": [
+   {"nombre": "Bambú & Beer", "precio": 115},
+   {"nombre": "Bambú Dance", "precio": 145}
+  ]},
+  {"titulo": "Tequila", "nota": "", "platillos": [
+   {"nombre": "Charro negro", "precio": 110},
+   {"nombre": "Margarita", "precio": 110},
+   {"nombre": "Paloma", "precio": 110},
+   {"nombre": "Matador", "precio": 110},
+   {"nombre": "Tequila sunrise", "precio": 110}
+  ]},
+  {"titulo": "Ron", "nota": "", "platillos": [
+   {"nombre": "Cuba libre", "precio": 110},
+   {"nombre": "Piña colada", "precio": 120},
+   {"nombre": "Mojito", "precio": 75},
+   {"nombre": "Daiquirí", "precio": 110}
+  ]},
+  {"titulo": "Vodka", "nota": "", "platillos": [
+   {"nombre": "Desarmador", "precio": 125},
+   {"nombre": "Pantera rosa", "precio": 110},
+   {"nombre": "Lemon red", "precio": 95},
+   {"nombre": "Cosmopolitan", "precio": 110}
+  ]},
+  {"titulo": "Mezcal y brandy", "nota": "", "platillos": [
+   {"nombre": "Vampiro", "precio": 135},
+   {"nombre": "Negroni", "precio": 115},
+   {"nombre": "París de noche", "precio": 120},
+   {"nombre": "Alexander", "precio": 125},
+   {"nombre": "Brandy en las rocas", "precio": 110}
+  ]},
+  {"titulo": "Whisky y digestivos", "nota": "", "platillos": [
+   {"nombre": "Mint julep", "precio": 135},
+   {"nombre": "John Collins", "precio": 135},
+   {"nombre": "Whisky en las rocas", "precio": 135},
+   {"nombre": "Licor 43", "precio": 90},
+   {"nombre": "Baileys", "precio": 99},
+   {"nombre": "Kahlúa", "precio": 85}
+  ]},
+  {"titulo": "Cerveza", "nota": "", "platillos": [
+   {"nombre": "Media natural", "precio": 65},
+   {"nombre": "Michelada 1/2", "precio": 80},
+   {"nombre": "Chelada 1/2", "precio": 70},
+   {"nombre": "Cubana 1/2", "precio": 80},
+   {"nombre": "Litro", "precio": 110},
+   {"nombre": "Michelada 1 L", "precio": 120},
+   {"nombre": "Camaronchela", "precio": 180},
+   {"nombre": "Cubeta de 6", "precio": 300, "detalle": "Corona, Modelo, Victoria, XX, Indio o Tecate"}
+  ]}
+ ]}
+]

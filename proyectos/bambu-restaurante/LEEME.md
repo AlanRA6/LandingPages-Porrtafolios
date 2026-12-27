@@ -1,58 +1,68 @@
 # Bambú Restaurante Bar: cómo usar las páginas
 
-Hay tres propuestas. Cada carpeta funciona sola y se puede subir tal cual.
+Hay cuatro propuestas, hechas con React y Vite. El 3D usa Three.js.
 
 | Página | Carpeta | Qué tiene |
 |---|---|---|
 | Bosque de bambú | `sitio/` | Página principal. Bosque animado y copa 3D en la portada: al tocar un trago se sirve. |
 | Molcajete | `propuestas/molcajete/` | El molcajete en 3D se arma mientras bajas. |
 | Copa | `propuestas/copa/` | La copa en 3D cambia de bebida mientras bajas. |
+| Sobremesa | `propuestas/sobremesa/` | Elegante y oscura, con las fotos como protagonistas. Abre con una animación del logo. Sin 3D. |
+
+Lo que comparten (menú, datos del negocio y piezas repetidas) está en `comun/`.
 
 ## Verlas en tu computadora
 
-Las páginas con 3D no abren con doble clic: necesitan un servidor local. Desde la carpeta raíz del repositorio:
+Necesitas Node.js 22.12 o más nuevo. En esta carpeta, la primera vez:
 
 ```
-python -m http.server 8765 --bind 127.0.0.1 --directory proyectos/bambu-restaurante
+npm install
 ```
 
-Luego abre en el navegador:
+Después, la que quieras ver:
 
-- http://127.0.0.1:8765/sitio/
-- http://127.0.0.1:8765/propuestas/molcajete/
-- http://127.0.0.1:8765/propuestas/copa/
+| Comando | Página | Dirección |
+|---|---|---|
+| `npm run dev` | Bosque | http://localhost:5173 |
+| `npm run dev:molcajete` | Molcajete | http://localhost:5174 |
+| `npm run dev:copa` | Copa | http://localhost:5175 |
+| `npm run dev:sobremesa` | Sobremesa | http://localhost:5176 |
 
-Para apagar el servidor, presiona Ctrl+C en la terminal. Si ves una versión vieja, recarga con Ctrl+F5.
+Los cambios se ven al guardar. Para apagar, Ctrl+C.
 
 ## Cambiar datos
 
-Cada página tiene su `js/config.js`. Es lo único que hay que editar para los datos que cambian:
+- **WhatsApp, teléfonos, horarios, temporada y cenas de Navidad:** `comun/config.js`. Vale para todas las páginas.
+- **Platillos y precios:** `comun/menu.json`. Vale para todas las páginas y el menú impreso. Si cambias el nombre de un platillo, busca también el nombre viejo en `sitio/src`, `propuestas` y `comun/datos.js`: algunos se destacan fuera del menú.
+- **Menú impreso:** `python menu/generar.py` rehace `menu/menu.html`. El PDF y las imágenes de `menu/` se exportaron desde esa página.
 
-| Campo | Qué hace |
+## Dónde está cada cosa
+
+| Qué | Dónde (dentro de cada página) |
 |---|---|
-| `whatsapp` | 10 dígitos sin espacios. Con número, los botones de reservar abren WhatsApp. |
-| `telefonos`, `horarios` | Texto que aparece en "Visítanos". Vacío: dice "por confirmar". |
-| `temporada` | `auto` (según el mes), `septiembre`, `octubre`, `diciembre` o `normal`. |
-| `cenasNavidad` | `true` solo si el restaurante confirma las cenas de Navidad y Año Nuevo. |
-
-- **Precios del menú:**
-  - En las propuestas salen de `menu/datos.py`. Después de editarlo, corre `python propuestas/generar.py` para regenerarlas (no edites su `index.html` a mano).
-  - En `sitio/` están escritos en `sitio/index.html`, incluidos los de los tragos de la copa (`data-precio`).
-- **Menú impreso:** también sale de `menu/datos.py`, y `python menu/generar.py` rehace `menu/menu.html`. El PDF y las imágenes de `menu/` se exportaron desde esa página.
+| Componentes | `src/App.jsx` y, en el bosque, `src/componentes/` |
+| Escenas 3D (menos Sobremesa) | `src/escenas/` |
+| Animación de inicio (solo Sobremesa) | `src/Splash.jsx` |
+| Estilos | `src/css/` |
+| Imágenes | `public/img/` |
+| Título, descripción y `noindex` | `index.html` |
 
 ## Probar sin cambiar nada
 
 Agrega esto al final de la dirección:
 
 - `?temporada=diciembre` (o `septiembre`, `octubre`, `normal`): muestra esa temporada.
-- `?menu=bar` (solo en `sitio/`): abre el menú en esa pestaña.
-- El botón redondo de abajo a la izquierda pausa las animaciones.
+- `#visita` (solo en Sobremesa): entra directo, sin la animación de inicio.
+- `?menu=bar` (solo en el bosque): abre el menú en esa pestaña.
 
-## Antes de publicar
+## Publicar
 
-1. Llena `js/config.js` con los datos reales.
+1. Llena `comun/config.js` con los datos reales.
 2. En el `index.html` de la página elegida, borra la línea `<meta name="robots" content="noindex">` para que Google la pueda mostrar.
-3. Sube solo la carpeta de esa página (por ejemplo, el contenido de `sitio/`).
-4. Revisa que el hosting comprima los archivos (gzip o brotli). Así el motor 3D baja de 561 KB a unos 140 KB.
+3. Corre `npm run build`. Cada página queda lista en su carpeta `dist/`.
+4. Sube solo el contenido de ese `dist/` (por ejemplo, `sitio/dist/`). Funciona en cualquier carpeta del hosting.
+5. Revisa que el hosting comprima los archivos (gzip o brotli).
+
+Si después cambias un dato, repite los pasos 3 y 4. Para revisar el resultado antes de subirlo: `npm run preview`, `npm run preview:molcajete`, `npm run preview:copa` o `npm run preview:sobremesa`.
 
 El diseño y sus decisiones están en `direccion.md`.

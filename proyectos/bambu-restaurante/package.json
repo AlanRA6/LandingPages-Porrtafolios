@@ -1,0 +1,31 @@
+{
+  "name": "bambu-restaurante",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "sitio",
+    "propuestas/molcajete",
+    "propuestas/copa",
+    "propuestas/sobremesa"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w sitio",
+    "dev:molcajete": "npm run dev -w propuestas/molcajete",
+    "dev:copa": "npm run dev -w propuestas/copa",
+    "dev:sobremesa": "npm run dev -w propuestas/sobremesa",
+    "build": "npm run build --workspaces",
+    "preview": "npm run preview -w sitio",
+    "preview:molcajete": "npm run preview -w propuestas/molcajete",
+    "preview:copa": "npm run preview -w propuestas/copa",
+    "preview:sobremesa": "npm run preview -w propuestas/sobremesa"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "vite": "^8.4.6"
+  }
+}
