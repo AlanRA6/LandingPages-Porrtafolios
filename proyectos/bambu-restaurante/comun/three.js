@@ -1,0 +1,4 @@
+// Solo las partes de Three.js que usan las escenas.
+export { ACESFilmicToneMapping, AmbientLight, BufferAttribute, BufferGeometry, CanvasTexture, CatmullRomCurve3, CircleGeometry, Color, CylinderGeometry, DirectionalLight, DoubleSide, FrontSide, Group, IcosahedronGeometry, InstancedMesh, MathUtils, Mesh, MeshBasicMaterial, MeshPhysicalMaterial, MeshStandardMaterial, NeutralToneMapping, NoToneMapping, Object3D, PCFShadowMap, PerspectiveCamera, PlaneGeometry, PMREMGenerator, Quaternion, Raycaster, Scene, ShaderMaterial, ShadowMaterial, SphereGeometry, Sprite, SpriteMaterial, SRGBColorSpace, TorusGeometry, Vector2, Vector3, WebGLRenderer } from "three";
+export { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
+export { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";

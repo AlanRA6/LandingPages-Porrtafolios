@@ -1,0 +1,48 @@
+.splash { overflow: hidden; position: fixed; z-index: 40; inset: 0; display: grid; place-items: center; background: #0d0b0d; touch-action: none; cursor: pointer; }
+.splash-logo { width: min(68vw, 540px, 70svh); aspect-ratio: 900 / 706; }
+.camara { position: relative; width: 100%; height: 100%; transform-origin: 63% 24%; }
+.pieza { position: absolute; background: url("/img/logo-piezas.webp") no-repeat; opacity: 0; }
+
+/* La cámara empieza cerca de las cañas y se aleja hasta ver el logo completo */
+.anda .camara { animation: aleja 2.3s cubic-bezier(.65, 0, .2, 1) both; }
+.anda .crece { animation: crece .55s cubic-bezier(.3, .7, .2, 1) both; }
+.anda .baja { animation: baja .7s cubic-bezier(.3, .7, .2, 1) both; }
+.anda .brota { animation: brota .9s cubic-bezier(.2, 1.35, .4, 1) both; }
+.anda .sube { animation: sube-letra .8s cubic-bezier(.16, 1, .3, 1) both; }
+.anda .asoma { animation: asoma .7s ease-out both; }
+.anda .tiende { animation: tiende .7s cubic-bezier(.16, 1, .3, 1) both; }
+.anda .llena { animation: llena .8s cubic-bezier(.3, .6, .3, 1) both; }
+.anda .p-copa { animation-duration: .8s; }
+
+/* Cada hoja nace de donde se une al tallo */
+.p-hoja1 { transform-origin: 90% 100%; --vuelta: 32deg; }
+.p-hoja2 { transform-origin: 100% 90%; --vuelta: 38deg; }
+.p-hoja3 { transform-origin: 100% 85%; --vuelta: 30deg; }
+.p-hoja4 { transform-origin: 0 100%; --vuelta: -40deg; }
+.p-acento { transform-origin: 0 100%; --vuelta: 30deg; }
+.p-linea1, .p-linea3, .p-linea5 { transform-origin: 100% 50%; }
+.p-linea2, .p-linea4, .p-linea6 { transform-origin: 0 50%; }
+
+/* La gota resbala de la punta de la hoja y llena la copa */
+.gota { position: absolute; left: 26.9%; top: 6.6%; width: 1.5%; aspect-ratio: 3 / 4; background: #f0e3b4; border-radius: 50% 50% 50% 50% / 66% 66% 34% 34%; opacity: 0; }
+.anda .gota { animation: gota .62s 1.14s both; }
+
+@keyframes aleja { from { transform: translate(-13%, 24%) scale(2.5); } to { transform: none; } }
+@keyframes crece { from { opacity: 1; clip-path: inset(100% -5% 0); transform: translateY(6%); } to { opacity: 1; clip-path: inset(-2% -5% 0); transform: none; } }
+@keyframes baja { from { opacity: 1; clip-path: inset(0 -5% 100%); } to { opacity: 1; clip-path: inset(0 -5% -2%); } }
+@keyframes brota { from { opacity: 0; transform: rotate(var(--vuelta)) scale(.15); } 30% { opacity: 1; } to { opacity: 1; transform: none; } }
+@keyframes sube-letra { from { opacity: 1; clip-path: inset(0 -2% 100%); transform: translateY(100%); } to { opacity: 1; clip-path: inset(-1% -2%); transform: none; } }
+@keyframes asoma { from { opacity: 0; } to { opacity: 1; } }
+@keyframes tiende { from { opacity: 1; transform: scaleX(0); } to { opacity: 1; transform: none; } }
+@keyframes llena { from { opacity: 1; clip-path: inset(100% 0 0); } to { opacity: 1; clip-path: inset(0); } }
+@keyframes gota {
+  0% { opacity: 0; transform: scale(.2); transform-origin: 50% 0; animation-timing-function: ease-out; }
+  38% { opacity: 1; transform: none; animation-timing-function: cubic-bezier(.5, 0, .9, .6); }
+  96% { opacity: 1; transform: translateY(640%); }
+  100% { opacity: 0; transform: translateY(680%); }
+}
+
+/* La portada espera a que el fondo se cierre sobre el letrero */
+.portada.tras-splash .escena img { animation: none; }
+.portada.en-pausa :is(h1, .letra, .portada-lado, .aros circle) { animation-play-state: paused; }
+.portada.tras-splash .aros circle { animation-delay: calc(.85s + var(--n) * .15s); }
